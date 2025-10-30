@@ -1,0 +1,197 @@
+/* Basic Reset */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app {
+  background-color: #fafafa;
+  color: #222;
+  min-height: 100vh;
+}
+
+.app.dark {
+  background-color: #121212;
+  color: #f2f2f2;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2.5rem;
+  background-color: #808000;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.nav-links a {
+  margin: 0 1rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+.mode-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: white;
+  color: #6a0dad;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mode-btn:hover {
+  background-color: #ffd700;
+  color: #6a0dad;
+}
+
+/* Home Section */
+.home {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.home h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.home h2 span {
+  color: #808000;
+}
+
+.home p {
+  max-width: 650px;
+  margin: 20px auto;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+/* Projects Section */
+.projects {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f2f2f2;
+}
+
+.app.dark .projects {
+  background-color: #1f1f1f;
+}
+
+.project-category {
+  margin-bottom: 60px;
+}
+
+.project-category h3 {
+  color: #6a0dad;
+  margin-bottom: 20px;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 0 20px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.app.dark .project-card {
+  background: #2e2e2e;
+  color: #f2f2f2;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Skills Section */
+.skills {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.skills h2 {
+  margin-bottom: 30px;
+}
+
+.skill-bar {
+  max-width: 500px;
+  margin: 25px auto;
+  text-align: left;
+}
+
+.skill-bar p {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.bar {
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 12px;
+}
+
+.bar span {
+  display: block;
+  height: 12px;
+  background-color: #808000;
+  border-radius: 20px;
+  transition: width 1s ease;
+}
+
+/* Contact Section */
+.contact {
+  background-color: #f9f9f9;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.app.dark .contact {
+  background-color: #1f1f1f;
+}
+
+.contact-info p {
+  margin: 10px 0;
+}
+
+.contact-info a {
+  color: #6a0dad;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+  color: #ffd700;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #808000;
+  color: white;
+  font-size: 0.9rem;
+}
